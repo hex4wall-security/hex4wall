@@ -1,0 +1,6 @@
+{
+  "name": "Hexawall Security",
+  "description": "Independent technology and cybersecurity studio building, testing, and securing web applications and APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
